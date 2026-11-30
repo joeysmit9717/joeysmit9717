@@ -1,4 +1,4 @@
-## Hi, I'm Joey 👋
+# Hi, I'm Joey 👋
 
 With a background in physics and mechanical engineering, I'm interested in applying data science, machine learning and computational methods to solve practical engineering and data-driven problems.
 
@@ -6,58 +6,39 @@ My interests also extend beyond engineering into areas such as business analytic
 
 My main areas of interest include:
 
-- Data Science & Machine Learning – extracting insights from data and developing predictive models.
+- **Data Science & Machine Learning** – extracting insights from data and developing predictive models.
+- **Predictive Maintenance & Reliability Engineering** – applying data-driven methods to equipment monitoring and failure prediction.
+- **Computational Engineering** – numerical modelling, simulation and topology optimization.
 
-- Predictive Maintenance & Reliability Engineering – applying data-driven methods to equipment monitoring and failure prediction.
+## 🛠️ Technical Skills
 
-- Computational Engineering – numerical modelling, simulation and topology optimization.
+- **Programming:** Python, SQL
+- **Databases:** PostgreSQL (pgAdmin)
+- **Containerization:** Docker
+- **Data Analysis:** Data cleaning, exploratory data analysis, statistical analysis
+- **Engineering:** Numerical modelling, signal processing, topology optimization
 
-🛠️ Technical Skills
+## 🚀 Featured Projects
 
-- Programming: Python, SQL
-
-- Databases: PostgreSQL (pgAdmin)
-
-- Containerization: Docker
-
-- Data Analysis: Data cleaning, exploratory data analysis, statistical analysis
-
-- Engineering: Numerical modelling, signal processing, topology optimization
-
-
-
-🚀 Featured Projects
-
-1. Predictive Maintenance – NASA C-MAPSS
+### 1. Predictive Maintenance – NASA C-MAPSS
 
 Remaining Useful Life (RUL) prediction for turbofan engines using NASA's C-MAPSS degradation dataset. Exploring machine learning and deep learning approaches, including Gaussian Process Regression, Random Forest and 1D CNN.
 
-2. Bearing Fault Diagnosis – CWRU
+### 2. Bearing Fault Diagnosis – CWRU
 
 Bearing fault classification using vibration data from the Case Western Reserve University dataset. Applying signal processing techniques, including Hilbert envelope analysis, combined with machine learning.
 
-3. Customer Segmentation – DVD Rental
+### 3. Customer Segmentation – DVD Rental
 
 Customer segmentation based on rental behaviour and genre preferences. Combining PostgreSQL data extraction with Python-based clustering, silhouette analysis and PCA.
 
-4. Customer Churn Analysis – IBM Telco
+### 4. Customer Churn Analysis – IBM Telco
 
 Exploring customer churn patterns using SQL and data analysis. Investigating customer behaviour and identifying patterns associated with customer retention and churn.
 
-5. Multi-material Topology Optimization
+### 5. Multi-material Topology Optimization
 
 Developing a density-based topology optimization framework for bi-material components, investigating interface stress constraints and the influence of printing orientation.
-
-
-🎯 Areas of Interest
-
-- Data Science & Engineering
-
-- Predictive Maintenance & Condition Monitoring
-
-- (Reliability) Engineering
-
-- Computational mechanics
 
 <!--
 **joeysmit9717/joeysmit9717** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
