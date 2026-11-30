@@ -16,7 +16,7 @@ My main areas of interest include:
 - **Databases:** PostgreSQL (pgAdmin)
 - **Containerization:** Docker
 - **Data Analysis:** Data cleaning, exploratory data analysis, statistical analysis
-- **Engineering:** Numerical modelling, signal processing, topology optimization
+- **Engineering:** Numerical modelling, signal processing, topology optimization, mechanical engineering and physics
 
 ## 🚀 Featured Projects
 
