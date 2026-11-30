@@ -28,7 +28,26 @@ My main areas of interest include:
 
 🚀 Featured Projects
 
-Selected projects demonstrating my work in data science, machine learning and computational engineering.
+1. Predictive Maintenance – NASA C-MAPSS
+
+Remaining Useful Life (RUL) prediction for turbofan engines using NASA's C-MAPSS degradation dataset. Exploring machine learning and deep learning approaches, including Gaussian Process Regression, Random Forest and 1D CNN.
+
+2. Bearing Fault Diagnosis – CWRU
+
+Bearing fault classification using vibration data from the Case Western Reserve University dataset. Applying signal processing techniques, including Hilbert envelope analysis, combined with machine learning.
+
+3. Customer Segmentation – DVD Rental
+
+Customer segmentation based on rental behaviour and genre preferences. Combining PostgreSQL data extraction with Python-based clustering, silhouette analysis and PCA.
+
+4. Customer Churn Analysis – IBM Telco
+
+Exploring customer churn patterns using SQL and data analysis. Investigating customer behaviour and identifying patterns associated with customer retention and churn.
+
+5. Multi-material Topology Optimization
+
+Developing a density-based topology optimization framework for bi-material components, investigating interface stress constraints and the influence of printing orientation.
+
 
 🎯 Areas of Interest
 
