@@ -2,7 +2,7 @@
 
 Hi, I'm Joey 👋
 
-With a background in physics and engineering, I'm interested in applying data science, machine learning and computational methods to solve practical engineering problems.
+With a background in physics and engineering, I'm interested in applying data science, machine learning and computational methods to solve practical engineering and data-driven problems. As some of my portfolio projects may give away, my interests also extend to a business finance area. When it comes to data-analysis, I consider myself very flexible as I'm interested in (and able to adapt to) a plethora of areas within an analytical setting.
 
 My main areas of interest include:
 
