@@ -51,13 +51,13 @@ Developing a density-based topology optimization framework for bi-material compo
 
 🎯 Areas of Interest
 
-- Data Science & Machine Learning
+- Data Science & Engineering
 
 - Predictive Maintenance & Condition Monitoring
 
 - (Reliability) Engineering
 
-- Computational Engineering
+- Computational mechanics
 
 <!--
 **joeysmit9717/joeysmit9717** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
