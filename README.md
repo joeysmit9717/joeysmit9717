@@ -1,6 +1,4 @@
-## Hi there 👋
-
-Hi, I'm Joey 👋
+## Hi, I'm Joey 👋
 
 With a background in physics and engineering, I'm interested in applying data science, machine learning and computational methods to solve practical engineering and data-driven problems.
 
