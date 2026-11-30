@@ -1,6 +1,6 @@
 ## Hi, I'm Joey 👋
 
-With a background in physics and engineering, I'm interested in applying data science, machine learning and computational methods to solve practical engineering and data-driven problems.
+With a background in physics and mechanical engineering, I'm interested in applying data science, machine learning and computational methods to solve practical engineering and data-driven problems.
 
 My interests also extend beyond engineering into areas such as business analytics and finance, as reflected in some of my portfolio projects. I enjoy working with data across different domains and adapting analytical methods to a wide range of problems and applications.
 
@@ -16,13 +16,15 @@ My main areas of interest include:
 
 - Programming: Python, SQL
 
-- Data Analysis: NumPy, Pandas, Matplotlib, Scikit-learn
+- Databases: PostgreSQL (pgAdmin)
 
-- Databases: PostgreSQL
+- Containerization: Docker
+
+- Data Analysis: Data cleaning, exploratory data analysis, statistical analysis
 
 - Engineering: Numerical modelling, signal processing, topology optimization
 
-- Machine Learning: Classification, clustering, regression and deep learning
+
 
 🚀 Featured Projects
 
