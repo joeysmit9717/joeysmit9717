@@ -6,23 +6,23 @@ With a background in physics and engineering, I'm interested in applying data sc
 
 My main areas of interest include:
 
-Data Science & Machine Learning – extracting insights from data and developing predictive models.
+- Data Science & Machine Learning – extracting insights from data and developing predictive models.
 
-Predictive Maintenance & Reliability Engineering – applying data-driven methods to equipment monitoring and failure prediction.
+- Predictive Maintenance & Reliability Engineering – applying data-driven methods to equipment monitoring and failure prediction.
 
-Computational Engineering – numerical modelling, simulation and topology optimization.
+- Computational Engineering – numerical modelling, simulation and topology optimization.
 
 🛠️ Technical Skills
 
-Programming: Python, SQL
+- Programming: Python, SQL
 
-Data Analysis: NumPy, Pandas, Matplotlib, Scikit-learn
+- Data Analysis: NumPy, Pandas, Matplotlib, Scikit-learn
 
-Databases: PostgreSQL
+- Databases: PostgreSQL
 
-Engineering: Numerical modelling, signal processing, topology optimization
+- Engineering: Numerical modelling, signal processing, topology optimization
 
-Machine Learning: Classification, clustering, regression and deep learning
+- Machine Learning: Classification, clustering, regression and deep learning
 
 🚀 Featured Projects
 
@@ -30,13 +30,13 @@ Selected projects demonstrating my work in data science, machine learning and co
 
 🎯 Areas of Interest
 
-Data Science & Machine Learning
+- Data Science & Machine Learning
 
-Predictive Maintenance & Condition Monitoring
+- Predictive Maintenance & Condition Monitoring
 
-Reliability Engineering
+- (Reliability) Engineering
 
-Computational Engineering
+- Computational Engineering
 
 <!--
 **joeysmit9717/joeysmit9717** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
