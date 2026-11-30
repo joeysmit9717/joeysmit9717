@@ -21,22 +21,27 @@ My main areas of interest include:
 ## 🚀 Featured Projects
 
 ### 1. Predictive Maintenance – NASA C-MAPSS
+https://github.com/joeysmit9717/NASA-C-MAPSS-Remaining-Useful-Life-RUL-
 
 Remaining Useful Life (RUL) prediction for turbofan engines using NASA's C-MAPSS degradation dataset. Exploring machine learning and deep learning approaches, including Gaussian Process Regression, Random Forest and 1D CNN.
 
 ### 2. Bearing Fault Diagnosis – CWRU
+https://github.com/joeysmit9717/CWRU-Bearing-Fault-Diagnosis
 
 Bearing fault classification using vibration data from the Case Western Reserve University dataset. Applying signal processing techniques, including Hilbert envelope analysis, combined with machine learning.
 
 ### 3. Customer Segmentation – DVD Rental
+https://github.com/joeysmit9717/DVD-Rental-customer-segmentation
 
 Customer segmentation based on rental behaviour and genre preferences. Combining PostgreSQL data extraction with Python-based clustering, silhouette analysis and PCA.
 
 ### 4. Customer Churn Analysis – IBM Telco
+https://github.com/joeysmit9717/IBM-Telco-Customer-Churn
 
 Exploring customer churn patterns using SQL and data analysis. Investigating customer behaviour and identifying patterns associated with customer retention and churn.
 
 ### 5. Multi-material Topology Optimization
+https://github.com/joeysmit9717/Interface-Stress-Constraint-Topology-Optimization
 
 Developing a density-based topology optimization framework for bi-material components, investigating interface stress constraints and the influence of printing orientation.
 
